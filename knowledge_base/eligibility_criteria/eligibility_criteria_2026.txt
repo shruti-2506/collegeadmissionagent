@@ -1,0 +1,124 @@
+GREENFIELD INSTITUTE OF TECHNOLOGY & SCIENCE (GITS)
+ELIGIBILITY CRITERIA FOR ALL PROGRAMMES — 2026-27
+
+SECTION 1 — UNDERGRADUATE ENGINEERING PROGRAMMES
+
+B.Tech Computer Science & Engineering (CSE)
+- Qualifying Exam: 12th / HSC (Science stream) or equivalent
+- Required Subjects: Physics, Chemistry, Mathematics (PCM) — mandatory
+- Minimum Marks: 45% aggregate in PCM (40% for SC/ST/PwD categories)
+- Entrance Exam: MHT-CET 2026 (PCM paper) for Maharashtra quota; JEE Main 2026 for AIQ
+- Total Intake: 120 seats
+- Available Specialisations: AI & ML, Data Science, Cybersecurity, Full-Stack Development
+
+B.Tech Electronics & Telecommunication Engineering (E&TC)
+- Qualifying Exam: 12th / HSC (Science stream) or equivalent
+- Required Subjects: Physics, Chemistry, Mathematics (PCM)
+- Minimum Marks: 45% aggregate in PCM (40% for reserved categories)
+- Entrance Exam: MHT-CET 2026 (PCM paper) for Maharashtra quota; JEE Main 2026 for AIQ
+- Total Intake: 60 seats
+
+B.Tech Mechanical Engineering (ME)
+- Qualifying Exam: 12th / HSC (Science stream) or equivalent
+- Required Subjects: Physics, Chemistry, Mathematics (PCM)
+- Minimum Marks: 45% aggregate in PCM (40% for reserved categories)
+- Entrance Exam: MHT-CET 2026 (PCM paper); JEE Main 2026 for AIQ
+- Total Intake: 60 seats
+
+B.Tech Civil Engineering (CE)
+- Qualifying Exam: 12th / HSC (Science stream) or equivalent
+- Required Subjects: Physics, Chemistry, Mathematics (PCM)
+- Minimum Marks: 45% aggregate in PCM (40% for reserved categories)
+- Entrance Exam: MHT-CET 2026 (PCM paper); JEE Main 2026 for AIQ
+- Total Intake: 60 seats
+
+B.Tech Artificial Intelligence & Data Science (AI&DS)
+- Qualifying Exam: 12th / HSC (Science stream) or equivalent
+- Required Subjects: Physics, Chemistry, Mathematics (PCM)
+- Minimum Marks: 45% aggregate in PCM (40% for reserved categories)
+- Entrance Exam: MHT-CET 2026 (PCM paper); JEE Main 2026 for AIQ
+- Total Intake: 60 seats
+
+SECTION 2 — UNDERGRADUATE SCIENCE & TECHNOLOGY PROGRAMMES
+
+BCA (Bachelor of Computer Applications)
+- Qualifying Exam: 12th / HSC (any stream)
+- Required Subjects: Mathematics in 10th standard (minimum pass). Mathematics at 12th level preferred.
+- Minimum Marks: 45% aggregate (40% for reserved categories)
+- Entrance Exam: Direct admission based on 12th marks. No entrance exam required.
+- Total Intake: 60 seats
+
+B.Sc. Computer Science
+- Qualifying Exam: 12th / HSC (Science stream preferred)
+- Required Subjects: Mathematics and/or Computer Science at 12th level
+- Minimum Marks: 45% aggregate (40% for reserved categories)
+- Total Intake: 60 seats
+
+B.Sc. Data Science & Analytics
+- Qualifying Exam: 12th / HSC (any stream with Mathematics)
+- Minimum Marks: 45% aggregate (40% for reserved categories)
+- Total Intake: 40 seats
+
+SECTION 3 — UNDERGRADUATE MANAGEMENT PROGRAMMES
+
+BBA (Bachelor of Business Administration)
+- Qualifying Exam: 12th / HSC (any stream)
+- Minimum Marks: 45% aggregate (40% for reserved categories)
+- Total Intake: 60 seats
+
+B.Com (Bachelor of Commerce)
+- Qualifying Exam: 12th / HSC (Commerce stream preferred; Science/Arts also eligible)
+- Minimum Marks: 45% aggregate (40% for reserved categories)
+- Total Intake: 60 seats
+
+SECTION 4 — POSTGRADUATE PROGRAMMES
+
+M.Tech Computer Science & Engineering
+- Qualifying Exam: B.E./B.Tech in CSE, IT, or related field
+- Minimum Marks: 50% aggregate (45% for reserved categories)
+- Entrance Exam: GATE 2026 (CS paper) — preferred; OR GITS-PGT (institute-level test)
+- Total Intake: 24 seats
+
+M.Tech VLSI & Embedded Systems
+- Qualifying Exam: B.E./B.Tech in E&TC, ECE, EEE, or related field
+- Minimum Marks: 50% aggregate (45% for reserved categories)
+- Entrance Exam: GATE 2026 (EC paper) — preferred; OR GITS-PGT
+- Total Intake: 18 seats
+
+MCA (Master of Computer Applications)
+- Qualifying Exam: B.Sc. (CS/IT/Maths), BCA, B.Com (with Maths), BBA (with Maths), or B.E./B.Tech
+- Minimum Marks: 50% aggregate (45% for reserved categories)
+- Entrance Exam: MHT-CET MCA 2026
+- Total Intake: 60 seats
+
+MBA (Master of Business Administration)
+- Qualifying Exam: Any bachelor's degree (minimum 3 years) from a recognised university
+- Minimum Marks: 50% aggregate (45% for reserved categories)
+- Entrance Exam: CAT 2025 / MAH-MBA-CET 2026 / ATMA / XAT
+- Specialisations: Finance, Marketing, HR, Business Analytics, Operations
+- Total Intake: 60 seats
+
+M.Sc. Data Science
+- Qualifying Exam: B.Sc. (CS/Maths/Statistics), BCA, or B.E./B.Tech
+- Minimum Marks: 50% aggregate (45% for reserved categories)
+- Total Intake: 30 seats
+
+SECTION 5 — DIPLOMA PROGRAMMES
+
+Diploma in Computer Engineering (3 Years)
+- Qualifying Exam: 10th Standard (SSC) or equivalent
+- Minimum Marks: 35% aggregate (pass marks for reserved categories)
+- Total Intake: 60 seats
+
+Diploma in Mechanical Engineering (3 Years)
+- Qualifying Exam: 10th Standard (SSC) or equivalent
+- Minimum Marks: 35% aggregate
+- Total Intake: 60 seats
+
+PCM BACKGROUND — ELIGIBLE PROGRAMMES SUMMARY
+Students with PCM (Physics, Chemistry, Mathematics) at 12th level are eligible for:
+- B.Tech CSE, E&TC, ME, CE, AI&DS
+- BCA (PCM not mandatory but advantageous)
+- B.Sc. Computer Science, B.Sc. Data Science & Analytics
+- BBA (stream not restricted)
+- B.Com (stream not restricted)

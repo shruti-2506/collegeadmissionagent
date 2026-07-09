@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ institution_short }} Admissions {{ admission_year }} — {{ agent_name }}</title>
+  <meta name="description" content="{{ institution }} | AI-powered Admission Advisory Agent | {{ admission_year }}">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- App Styles -->
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════ TOPBAR ═══════════════════════════════════ -->
+<header class="topbar" role="banner">
+  <div class="topbar-brand">
+    <div class="logo-circle">{{ institution_short[:1] }}</div>
+    <div>
+      <div>{{ institution_short }} <span style="font-weight:400;opacity:.85">Admissions</span></div>
+      <div style="font-size:10.5px;font-weight:400;opacity:.75" class="tagline">{{ tagline }}</div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    <!-- Usage monitor -->
+    <div class="usage-bar-wrapper" title="IBM watsonx.ai Lite RU usage this month">
+      <span>RU Budget</span>
+      <div class="usage-bar">
+        <div class="usage-bar-fill" id="usage-fill" style="width:0%"></div>
+      </div>
+      <span id="usage-label">0%</span>
+    </div>
+    <!-- Dark mode toggle -->
+    <button class="btn-icon" id="dark-toggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+      <i class="fas fa-moon"></i>
+    </button>
+    <!-- Clear chat -->
+    <button class="btn-icon" id="clear-chat" title="Clear conversation" aria-label="Clear conversation">
+      <i class="fas fa-eraser"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════════════════════ MAIN LAYOUT ══════════════════════════════ -->
+<div class="main-layout">
+
+  <!-- ╔═══════════════════════════════════════════════════════════════════╗
+       ║  LEFT SIDEBAR — Info Panels                                      ║
+       ╚═══════════════════════════════════════════════════════════════════╝ -->
+  <aside class="sidebar" role="complementary" aria-label="Information panels">
+
+    <!-- Tab navigation -->
+    <nav class="panel-tabs" role="tablist" aria-label="Information panels">
+      <button class="panel-tab active" data-panel="courses"      role="tab" title="Course Explorer">📚 Courses</button>
+      <button class="panel-tab"        data-panel="fees"         role="tab" title="Fees & Scholarships">💰 Fees</button>
+      <button class="panel-tab"        data-panel="deadlines"    role="tab" title="Dates & Deadlines">📅 Dates</button>
+      <button class="panel-tab"        data-panel="checklist"    role="tab" title="Document Checklist">✅ Docs</button>
+      <button class="panel-tab"        data-panel="faq"          role="tab" title="FAQ">❓ FAQ</button>
+    </nav>
+
+    <!-- ── Panel 1: Course Explorer ─────────────────────────────────── -->
+    <section id="panel-courses" class="panel-section active" role="tabpanel">
+      <div class="section-header">Course & Eligibility Explorer</div>
+      <div class="course-filter">
+        <button class="filter-btn active" onclick="filterCourses('all', this)">All</button>
+        <button class="filter-btn" onclick="filterCourses('engineering', this)">Engineering</button>
+        <button class="filter-btn" onclick="filterCourses('postgraduate', this)">PG</button>
+        <button class="filter-btn" onclick="filterCourses('science', this)">Science</button>
+        <button class="filter-btn" onclick="filterCourses('management', this)">Mgmt</button>
+        <button class="filter-btn" onclick="filterCourses('diploma', this)">Diploma</button>
+      </div>
+      <div id="courses-container">
+        <div class="empty-state"><i class="fas fa-spinner fa-spin"></i> Loading…</div>
+      </div>
+    </section>
+
+    <!-- ── Panel 2: Fee Structure ─────────────────────────────────── -->
+    <section id="panel-fees" class="panel-section" role="tabpanel">
+      <div class="section-header">Fee Structure {{ admission_year }}</div>
+
+      <div class="fee-table-wrapper">
+        <table class="fee-table">
+          <thead>
+            <tr><th>Programme</th><th>Quota</th><th>Annual Fee</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>B.Tech (All branches)</td><td>State (CAP)</td><td>₹1,40,000</td></tr>
+            <tr><td>B.Tech (All branches)</td><td>Management</td><td>₹1,85,000</td></tr>
+            <tr><td>B.Tech (All branches)</td><td>NRI/OCI</td><td>USD 3,500</td></tr>
+            <tr><td>MCA</td><td>State (CAP)</td><td>₹90,000</td></tr>
+            <tr><td>MCA</td><td>Management</td><td>₹1,15,000</td></tr>
+            <tr><td>MBA</td><td>State (CAP)</td><td>₹1,00,000</td></tr>
+            <tr><td>MBA</td><td>Management</td><td>₹1,35,000</td></tr>
+            <tr><td>M.Tech CSE/VLSI</td><td>State</td><td>₹1,20,000</td></tr>
+            <tr><td>M.Sc. Data Science</td><td>Open</td><td>₹80,000</td></tr>
+            <tr><td>BCA</td><td>Open</td><td>₹77,000</td></tr>
+            <tr><td>B.Sc. CS</td><td>Open</td><td>₹65,000</td></tr>
+            <tr><td>B.Sc. Data Science</td><td>Open</td><td>₹65,000</td></tr>
+            <tr><td>BBA</td><td>Open</td><td>₹82,000</td></tr>
+            <tr><td>B.Com</td><td>Open</td><td>₹48,000</td></tr>
+            <tr><td>Diploma (CS/ME)</td><td>Open</td><td>₹35,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top:10px;font-size:11.5px;color:var(--text-muted);border:1px solid var(--border);border-radius:8px;padding:9px">
+        💳 <b>Payment Schedule:</b> Sem 1 due by <b>30 Jul 2026</b> · Sem 2 due by <b>10 Jan 2027</b>
+        · Late penalty ₹500/week<br>
+        💡 One-time processing fee: ₹1,500 (non-refundable) · Caution deposit: ₹5,000 (refundable)
+      </div>
+
+      <div class="section-header" style="margin-top:10px">Scholarships & Financial Aid</div>
+      <div class="scholarship-card">
+        <div class="scholarship-card-title">🏆 GITS Merit Scholarships</div>
+        <ul style="font-size:12px;padding-left:16px;color:var(--text)">
+          <li><b>Top Rank Scholar:</b> 100% tuition waiver — Top 100 MHT-CET rankers</li>
+          <li><b>Merit Tier 1:</b> 50% waiver — MHT-CET ≥ 99th percentile</li>
+          <li><b>Merit Tier 2:</b> 25% waiver — MHT-CET ≥ 97th percentile</li>
+          <li><b>Sports Excellence:</b> 50% waiver — National/State champions</li>
+          <li><b>Girl Child Award:</b> Extra 10% concession for female students</li>
+          <li><b>Sibling Concession:</b> 10% on tuition for 2nd enrolled sibling</li>
+        </ul>
+      </div>
+      <div style="margin-top:8px;border:1px solid var(--border);border-radius:8px;padding:9px;font-size:12px">
+        🏛️ <b>Govt. Scholarships:</b> GOI Post-Matric (SC/ST), OBC Post-Matric, EBC (₹20,000/yr), EWS (₹15,000/yr)<br>
+        Apply at <a href="https://mahadbt.maharashtra.gov.in" target="_blank">mahadbt.maharashtra.gov.in</a>
+      </div>
+      <div style="margin-top:8px;border:1px solid var(--border);border-radius:8px;padding:9px;font-size:12px">
+        🏦 <b>Education Loans:</b> SBI, Bank of Maharashtra, Canara Bank — up to ₹25 lakhs for PG.
+        Contact Accounts Office for assistance.
+      </div>
+    </section>
+
+    <!-- ── Panel 3: Deadlines ─────────────────────────────────────── -->
+    <section id="panel-deadlines" class="panel-section" role="tabpanel">
+      <div class="section-header">Key Dates & Deadlines {{ admission_year }}</div>
+      <div id="deadlines-container">
+        <div class="empty-state"><i class="fas fa-spinner fa-spin"></i> Loading…</div>
+      </div>
+    </section>
+
+    <!-- ── Panel 4: Document Checklist ───────────────────────────── -->
+    <section id="panel-checklist" class="panel-section" role="tabpanel">
+      <div class="section-header">Document Checklist Generator</div>
+      <div class="checklist-controls">
+        <div>
+          <label style="font-size:11.5px;font-weight:600;color:var(--text-muted);display:block;margin-bottom:3px">Select Programme</label>
+          <select class="form-select" id="prog-select">
+            <option value="b.tech">B.Tech (Engineering)</option>
+            <option value="mca">MCA</option>
+            <option value="mba">MBA</option>
+            <option value="m.tech">M.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="b.sc">B.Sc. (CS/Data Science)</option>
+            <option value="bba">BBA</option>
+            <option value="b.com">B.Com</option>
+          </select>
+        </div>
+        <div>
+          <label style="font-size:11.5px;font-weight:600;color:var(--text-muted);display:block;margin-bottom:3px">Candidate Category</label>
+          <select class="form-select" id="cat-select">
+            <option value="general">General / Open</option>
+            <option value="obc">OBC (Non-Creamy Layer)</option>
+            <option value="sc">SC (Scheduled Caste)</option>
+            <option value="st">ST (Scheduled Tribe)</option>
+            <option value="ews">EWS</option>
+            <option value="pwd">PwD (Person with Disability)</option>
+            <option value="nri">NRI / OCI</option>
+            <option value="management">Management Quota</option>
+          </select>
+        </div>
+        <button id="gen-checklist-btn"
+          style="padding:8px 14px;background:var(--primary);color:#fff;border:none;border-radius:8px;font-weight:600;cursor:pointer;font-size:12.5px;transition:all .2s">
+          <i class="fas fa-list-check"></i>&nbsp; Generate Checklist
+        </button>
+      </div>
+      <div id="checklist-container">
+        <div class="empty-state" style="padding:16px 0">
+          Select a programme and category above, then click <b>Generate Checklist</b>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Panel 5: FAQ ─────────────────────────────────────────── -->
+    <section id="panel-faq" class="panel-section" role="tabpanel">
+      <div class="section-header">Frequently Asked Questions</div>
+      <div id="faq-container">
+        <div class="empty-state"><i class="fas fa-spinner fa-spin"></i> Loading…</div>
+      </div>
+      <div style="margin-top:10px;font-size:12px;color:var(--text-muted);text-align:center">
+        💬 Can't find your answer? Ask <b>{{ agent_name }}</b> in the chat →
+      </div>
+    </section>
+
+  </aside>
+
+  <!-- ╔═══════════════════════════════════════════════════════════════════╗
+       ║  RIGHT AREA — Chat Interface                                     ║
+       ╚═══════════════════════════════════════════════════════════════════╝ -->
+  <main class="content-area" role="main">
+    <div class="chat-area">
+
+      <!-- Chat header -->
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="bot-avatar">🎓</div>
+          <div>
+            <div class="bot-name">{{ agent_name }}</div>
+            <div class="bot-status">
+              <span class="status-dot"></span>
+              Online · {{ institution_short }} Admission Counsellor
+            </div>
+          </div>
+        </div>
+        <div style="font-size:11.5px;color:var(--text-muted);text-align:right;display:none" id="lang-hint">
+          Supports English · हिंदी · मराठी
+        </div>
+      </div>
+
+      <!-- Messages container -->
+      <div id="chat-messages" class="chat-messages" role="log" aria-live="polite" aria-label="Conversation">
+        <!-- Welcome message injected by JS -->
+        <div class="message bot">
+          <div class="msg-avatar bot">🎓</div>
+          <div>
+            <div class="msg-bubble">
+              <div class="welcome-msg">
+                <div class="wm-icon">🎓</div>
+                <div class="wm-title">{{ welcome_banner }}</div>
+                <div class="wm-sub">{{ greeting }}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Input area -->
+      <div class="chat-input-area">
+        <div class="lang-selector-row">
+          <span style="font-size:11.5px;color:var(--text-muted);font-weight:600">🌐 Language:</span>
+          <button class="lang-btn active" data-lang="en">English</button>
+          <button class="lang-btn" data-lang="hi">हिंदी</button>
+          <button class="lang-btn" data-lang="mr">मराठी</button>
+        </div>
+
+        <div class="input-row">
+          <textarea
+            id="chat-input"
+            rows="1"
+            placeholder="Ask me anything about admissions…"
+            aria-label="Type your admission query"
+            autocomplete="off"
+          ></textarea>
+          <button class="btn-send" id="send-btn" disabled aria-label="Send message">
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+
+        <div class="quick-prompts" aria-label="Quick question suggestions">
+          <button class="quick-prompt">What is the eligibility for B.Tech CSE?</button>
+          <button class="quick-prompt">Which courses for PCM students?</button>
+          <button class="quick-prompt">What is the application fee for M.Sc.?</button>
+          <button class="quick-prompt">Last date to apply for B.Tech?</button>
+          <button class="quick-prompt">Documents needed for SC category?</button>
+          <button class="quick-prompt">Are scholarships available?</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</div><!-- end main-layout -->
+
+<!-- Toast container -->
+<div id="toast-container" role="alert" aria-live="assertive"></div>
+
+<!-- Footer (hidden in main layout, shown on mobile scroll) -->
+<footer style="text-align:center;font-size:11px;color:var(--text-light);padding:12px;border-top:1px solid var(--border);display:none" id="mobile-footer">
+  {{ footer_text }}
+</footer>
+
+<!-- ─── Inline data for JS ─────────────────────────────────────────────── -->
+<script>
+  window.INSTITUTION_SHORT = {{ institution_short | tojson }};
+  window.GREETING_TEXTS = {
+    en: {{ greeting | tojson }},
+    hi: "नमस्ते! मैं AdmitBot हूँ — {{ institution_short }} 2026-27 के लिए आपका प्रवेश मार्गदर्शक। पाठ्यक्रम, पात्रता, शुल्क या समय-सीमा के बारे में पूछें।",
+    mr: "नमस्कार! मी AdmitBot — {{ institution_short }} 2026-27 साठी तुमचा प्रवेश मार्गदर्शक. अभ्यासक्रम, पात्रता, शुल्क किंवा अंतिम तारखांबद्दल विचारा."
+  };
+</script>
+<script src="/static/js/main.js"></script>
+</body>
+</html>

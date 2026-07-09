@@ -1,0 +1,90 @@
+GREENFIELD INSTITUTE OF TECHNOLOGY & SCIENCE (GITS)
+FREQUENTLY ASKED QUESTIONS — ADMISSIONS 2026-27
+Source: Official Admissions Brochure 2026, Section 7
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 1: What is the last date to apply for B.Tech programmes?
+──────────────────────────────────────────────────────────────────────────────
+Answer: The last date to submit the online application form for B.Tech programmes through the CAP (Centralised Admission Process) is governed by DTE Maharashtra. Typically, CAP Round 1 registration closes in the last week of July 2026. For GITS Institute-level (Management Quota) applications, the last date is 15th August 2026. Check https://admissions.gits.edu.in for real-time updates.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 2: What documents are required for admission?
+──────────────────────────────────────────────────────────────────────────────
+Answer: The following documents are required at the time of admission:
+1. 10th Mark Sheet (SSC) — original + 2 photocopies
+2. 12th Mark Sheet (HSC) — original + 2 photocopies
+3. School / College Leaving Certificate — original
+4. MHT-CET 2026 / JEE Main 2026 Score Card (for engineering)
+5. CAP Allotment Letter (for state quota admissions)
+6. Caste Certificate (if applicable) — original + 2 photocopies
+7. Caste Validity Certificate (for SC/ST/VJ/NT/OBC)
+8. Non-Creamy Layer Certificate (for OBC) — issued within last 12 months
+9. Domicile Certificate (Maharashtra)
+10. Income Certificate (for scholarship/EWS eligibility)
+11. Aadhaar Card — original + photocopy
+12. Passport-size photographs — 6 copies (recent, coloured, white background)
+13. Migration Certificate (if from outside Maharashtra board)
+14. Medical Fitness Certificate (for certain programmes)
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 3: Is hostel facility available? What are the charges?
+──────────────────────────────────────────────────────────────────────────────
+Answer: Yes, GITS provides separate hostel facilities for boys and girls on campus.
+- Non-AC Hostel: ₹45,000 per year (includes room charges)
+- AC Hostel: ₹65,000 per year
+- Mess charges (vegetarian): ₹42,000 per year (approximately ₹115 per day)
+- Hostel admission is on a first-come-first-served basis. Apply separately at https://hostel.gits.edu.in.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 4: What entrance exams are accepted for B.Tech admission?
+──────────────────────────────────────────────────────────────────────────────
+Answer: For Maharashtra State Quota B.Tech admissions, MHT-CET 2026 (PCM paper) is the primary entrance exam. For All India Quota (AIQ) seats, JEE Main 2026 score is considered. For Management Quota seats, GITS conducts its own counselling and no separate entrance test is required — merit is based on 12th marks.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 5: Can I apply if I have a PCB background (Biology instead of Maths)?
+──────────────────────────────────────────────────────────────────────────────
+Answer: Students with PCB (Physics, Chemistry, Biology) background are NOT eligible for B.Tech engineering programmes as Mathematics is mandatory. However, PCB students may apply for B.Sc. (Biotechnology/Microbiology if offered), BBA, B.Com, or BCA (subject to having Maths in 10th standard). It is strongly recommended that PCB students interested in technology opt for BCA where Mathematics at 10th level is sufficient.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 6: What is the application fee for M.Sc. courses?
+──────────────────────────────────────────────────────────────────────────────
+Answer: The application fee for M.Sc. programmes (M.Sc. Computer Science, M.Sc. Data Science) is:
+- General / OBC Category: ₹800
+- SC / ST / PwD Category: ₹400
+Payment is online only. The fee is non-refundable.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 7: Is there any scholarship for meritorious students?
+──────────────────────────────────────────────────────────────────────────────
+Answer: Yes, GITS offers several scholarships:
+- Top Rank Scholar Award: 100% tuition fee waiver for top 100 MHT-CET rankers
+- Merit Tier 1: 50% waiver for ≥99 percentile in MHT-CET
+- Merit Tier 2: 25% waiver for ≥97 percentile in MHT-CET
+- Sports Excellence Award: 50% waiver for national/state sports achievers
+- Girl Child Encouragement: Additional 10% concession for female students
+Government scholarships (GOI, OBC, EWS) are also available. Apply at mahadbt.maharashtra.gov.in.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 8: What is the last date to submit documents after admission?
+──────────────────────────────────────────────────────────────────────────────
+Answer: All original documents must be submitted within 7 days of fee payment confirmation. The final deadline for document submission is 31st August 2026. Students failing to submit documents by this date may have their admission cancelled. In exceptional cases, a 7-day extension may be granted by the Admissions Office on written request.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 9: Can NRI students apply? What is the process?
+──────────────────────────────────────────────────────────────────────────────
+Answer: Yes, NRI/OCI/PIO students can apply under the NRI quota (5% of intake). The application fee is ₹2,500. Admission is based on academic merit. NRI candidates must submit: valid passport, visa/OCI card, foreign qualification equivalency certificate from Association of Indian Universities (AIU), and proof of NRI status of sponsor. Fees for NRI quota: USD 3,500 per year or INR equivalent.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 10: How do I check my application status?
+──────────────────────────────────────────────────────────────────────────────
+Answer: You can track your application status by logging into https://admissions.gits.edu.in with your registered email and application number. Status updates are also sent via email and SMS. For queries, contact admissions@gits.edu.in or call +91-20-1234-5678 (Mon–Sat, 9 AM – 5 PM).
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 11: Is there a lateral entry option for Diploma holders?
+──────────────────────────────────────────────────────────────────────────────
+Answer: Yes. Diploma holders (3-year polytechnic diploma from a recognised board) can apply for direct 2nd year (Lateral Entry) admission to B.Tech programmes. Minimum 45% marks in Diploma required (40% for reserved categories). Admission is through DTE Maharashtra Lateral Entry process or GITS Lateral Entry Test (GITS-LET). Contact admissions@gits.edu.in for details.
+
+──────────────────────────────────────────────────────────────────────────────
+FAQ 12: What languages does AdmitBot support?
+──────────────────────────────────────────────────────────────────────────────
+Answer: AdmitBot supports queries in English, Hindi, and Marathi. You can ask your questions in any of these languages and AdmitBot will respond in the same language. For official queries and legal matters, English remains the language of record.
